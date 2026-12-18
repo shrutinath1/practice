@@ -11,4 +11,5 @@ int main() {
   } else {
     std::cout << "Odd" << std::endl;
   }
+  return 0;
 }
